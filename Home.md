@@ -1,6 +1,6 @@
 The name "Porphyry" refers to one of the most ancient graphical knowledge models.
 
-The Porphyry software is intended to explore corpora through several concurrent categorisation systems, owing to an innovative interactive visualization based on co-occurrences.  
+With Porphyry, users can explore corpora through several concurrent categorisation systems.
 
 Used in qualitative document analysis, it assists the analyst in [experimental reading](wiki/screencasts.html) and in [comparing different analyses](wiki/screencasts.html).
 
