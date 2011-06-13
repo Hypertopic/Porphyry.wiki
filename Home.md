@@ -9,10 +9,26 @@ Credits
 
 Project Management: Aurélien Bénel
 
-- v0 (1998): Aurélien Bénel designed a simple browsing system for digital libraries.
-- v1 (1999): Aurélien Bénel created an algorithm for multidimensional browsing, and Franck Eyraud the corresponding user interface.
-- v2 (2000): Aurélien Bénel enhanced the user interface. Mehdi Lababidi created the first annotation system (see LaSuli), and the first document server (see Steatite). Thomas Buisson created the first structure server (see Argos). 
-- v3 (2001-2002): Aurélien Bénel, Thomas Buisson, Rémi Huynh, Olivier Martin, Élodie Tasia, Rodolphe Vatré, Jocelyn Viallon
-- v4 (2003): Tiphaine Accary, Aurélien Bénel, Guillaume Deshors, Caroline Djambian, Julien Gossa, Baptiste Meurant, Michel Nux
-- v5 (2006-2010): Aurélien Bénel, Chao Zhou
-- v6 (2010-)
+- v0 (1998)
+  - Mockup of a browsing system for digital libraries (Aurélien Bénel).
+- v1 (1999)
+  - Algorithm for multidimensional browsing (Aurélien Bénel).
+  - User interface for multidimensional browsing (Franck Eyraud).
+- v2 (2000)
+  - Annotation system and document server (Mehdi Lababidi) .
+  - Structure server (Thomas Buisson). 
+  - User interface enhanced (Aurélien Bénel).
+- v3 (2001-2002)
+  - Distributed servers (Thomas Buisson). 
+  - First use of Web services (Rémi Huynh, Olivier Martin, Élodie Tasia, Rodolphe Vatré, Jocelyn Viallon)
+  - User interface enhanced (Aurélien Bénel).
+- v4 (2003)
+  - Patent search (Caroline Djambian).
+  - State of the art in open-source licenses and community management (Michel Nux) 
+  - Refactoring (Guillaume Deshors, Julien Gossa, Baptiste Meurant)
+  - User interface enhanced (Aurélien Bénel).
+- v5 (2006-2010)
+  - Compliance with Hypertopic protocol v1 (Aurélien Bénel).
+  - Tag-cloud based visualization (Aurélien Bénel, Chao Zhou).
+- v6 (2010-2011)
+  - Compliance with Hypertopic protocol v2 (Aurélien Bénel).
