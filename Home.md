@@ -22,7 +22,7 @@ Project Management: Aurélien Bénel
   - Distributed servers (Thomas Buisson). 
   - First use of Web services (Rémi Huynh, Olivier Martin, Élodie Tasia, Rodolphe Vatré, Jocelyn Viallon)
   - User interface enhanced (Aurélien Bénel).
-- v4 (2003)
+- v4 (2003-2005)
   - Patent search (Caroline Djambian).
   - State of the art in open-source licenses and community management (Michel Nux) 
   - Refactoring (Guillaume Deshors, Julien Gossa, Baptiste Meurant)
