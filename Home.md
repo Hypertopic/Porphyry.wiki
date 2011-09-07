@@ -31,7 +31,7 @@ Project Management: Aurélien Bénel
   - Compliance with Hypertopic protocol v1 (Aurélien Bénel)
      - compatibility with Agorae/Argos,
      - compatibility with Cassandre.
-  - User interface responsiveness (Aurélien Bénel).
+  - User interface ergonomics and responsiveness (Aurélien Bénel).
   - Tag-cloud based visualization (Aurélien Bénel, Chao Zhou).
 - v6 (2010-2011)
   - Compliance with Hypertopic protocol v2 (Aurélien Bénel)
