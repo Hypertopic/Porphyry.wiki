@@ -29,10 +29,10 @@ Project Management: Aurélien Bénel
   - User interface enhanced (Aurélien Bénel).
 - v5 (2006-2010)
   - Compliance with Hypertopic protocol v1 (Aurélien Bénel)
-    - compatibility with Agorae/Argos,
-    - compatibility with Cassandre.
+     - compatibility with Agorae/Argos,
+     - compatibility with Cassandre.
   - Tag-cloud based visualization (Aurélien Bénel, Chao Zhou).
 - v6 (2010-2011)
   - Compliance with Hypertopic protocol v2 (Aurélien Bénel)
-    - load performance,
-    - syndication of different services (Argos, Cassandre, Steatite...).
+     - load performance,
+     - syndication of different services (Argos, Cassandre, Steatite...).
