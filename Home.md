@@ -23,7 +23,7 @@ Project Management: Aurélien Bénel
   - First use of Web services (Rémi Huynh, Olivier Martin, Élodie Tasia, Rodolphe Vatré, Jocelyn Viallon)
   - User interface enhanced (Aurélien Bénel).
 - v4 (2003-2006)
-  - Patent search (Caroline Djambian).
+  - Patent search on annotation and multidimensional browsing (Caroline Djambian).
   - State of the art in open-source licenses and community management (Michel Nux) 
   - Refactoring (Guillaume Deshors, Julien Gossa, Baptiste Meurant)
   - User interface enhanced (Aurélien Bénel).
