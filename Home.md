@@ -28,7 +28,11 @@ Project Management: Aurélien Bénel
   - Refactoring (Guillaume Deshors, Julien Gossa, Baptiste Meurant)
   - User interface enhanced (Aurélien Bénel).
 - v5 (2006-2010)
-  - Compliance with Hypertopic protocol v1 (Aurélien Bénel): compatibility with Agorae/Argos, and Cassandre.
+  - Compliance with Hypertopic protocol v1 (Aurélien Bénel)
+    - compatibility with Agorae/Argos,
+    - compatibility with Cassandre.
   - Tag-cloud based visualization (Aurélien Bénel, Chao Zhou).
 - v6 (2010-2011)
-  - Compliance with Hypertopic protocol v2 (Aurélien Bénel): load performance, syndication of different services (e.g. Argos and Cassandre).
+  - Compliance with Hypertopic protocol v2 (Aurélien Bénel)
+    - load performance,
+    - syndication of different services (Argos, Cassandre, Steatite...).
