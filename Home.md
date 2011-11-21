@@ -37,3 +37,8 @@ Project Management: Aurélien Bénel
   - Compliance with Hypertopic protocol v2 (Aurélien Bénel)
      - load performance,
      - syndication of different services (Argos, Cassandre, Steatite...).
+
+References
+----------
+
+- [Porphyry & Steatite: Software layers for sense makers in humanities](http://publications.tech-cico.fr/67ca5e52a936fd8998a2bfc6cd70c34f)
