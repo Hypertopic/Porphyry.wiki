@@ -2,7 +2,7 @@ The name "Porphyry" refers to one of the most ancient graphical knowledge models
 
 With Porphyry, users can explore corpora through several concurrent categorisation systems.
 
-Used in qualitative document analysis, it assists the analyst in [experimental reading](http://benel.github.com/Porphyry/) and in [comparing different analyses](http://benel.github.com/Porphyry/).
+Used in qualitative document analysis, it assists the analyst in [experimental reading](http://benel.github.com/Porphyry/#browse) and in [comparing different analyses](http://benel.github.com/Porphyry/#compare).
 
 Credits
 -------
