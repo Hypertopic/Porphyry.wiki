@@ -67,8 +67,8 @@ References
 ----------
 
 - [Software layers for sense makers in humanities](http://publications.tech-cico.fr/67ca5e52a936fd8998a2bfc6cd70c34f)
-- Semantics for scholarly publications retrieval
-- Truth in the Digital Library: From Ontological to Hermeneutical Systems
+- [Semantics for scholarly publications retrieval](http://publications.tech-cico.fr/e737b2eb9d88b15fad5cad731e629a82)
+- [Truth in the Digital Library: From Ontological to Hermeneutical Systems](http://publications.tech-cico.fr/e737b2eb9d88b15fad5cad731e61e41e)
 - [Corpus scientifiques numérisés : Savoirs de référence et points de vue des experts](http://publications.tech-cico.fr/ce329c153e7b8873a03ec0284701e69c)
-- Expression du point de vue des lecteurs dans les bibliothèques numériques spécialisées
+- [Expression du point de vue des lecteurs dans les bibliothèques numériques spécialisées](http://publications.tech-cico.fr/e737b2eb9d88b15fad5cad731e65e46d)
 
