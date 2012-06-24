@@ -19,7 +19,7 @@ Porphyry complies with the [Hypertopic model](http://www.hypertopic.org/) but ha
 Genesis
 -------
 
-Porphyry would not exist without the transdisciplinary seminar of ARTCADHi (dir. [Andrea Iacovella](http://www.larumeurlibre.fr/fr/auteurs/andrea_iacovella)). Researchers in history, historiography, archaeology, and art history came with their document corpora and their related research topics. The transdisciplinary study of corpora and research practices lead to the design of theoretical models.
+Porphyry would not exist without the transdisciplinary seminar of ARTCADHi (dir. [Andrea Iacovella](http://www.larumeurlibre.fr/auteurs/andrea_iacovella)). Researchers in history, historiography, archaeology, and art history came with their document corpora and their related research topics. The transdisciplinary study of corpora and research practices lead to the design of theoretical models.
 
 First, archaeologists had been early adopters of databases and expert systems. They had experienced the limits of impersonal “data” and “facts”. The archaeologists in our team proposed instead the notion of “source”: from ancient texts, to artifacts photographs and even to researchers’ articles, all of those are sources (i.e. authored “discourses”).
 
