@@ -58,7 +58,7 @@ Project Management: Aurélien Bénel
      - compatibility with Cassandre.
   - User interface ergonomics and responsiveness (Aurélien Bénel).
   - Tag-cloud based visualization (Aurélien Bénel, Chao Zhou).
-- v6 (2010-2011)
+- v6 (2010-2012)
   - Compliance with Hypertopic protocol v2 (Aurélien Bénel)
      - load performance,
      - syndication of different services (Argos, Cassandre, Steatite...).
