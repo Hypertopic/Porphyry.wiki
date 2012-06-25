@@ -5,7 +5,7 @@ With Porphyry software, users can explore corpora through several concurrent cat
 Functional features
 -------------------
 
-Used in qualitative document analysis, Porphyry assists the analyst in [experimental reading](http://benel.github.com/Porphyry/#browse) and in [comparing different analyses](http://benel.github.com/Porphyry/#compare).
+Used in qualitative document analysis, Porphyry assists the analyst in [experimental reading](http://www.hypertopic.org/Hypertopic/Media/ironAge_porphyry_browse.mov) and in [comparing different analyses](http://www.hypertopic.org/Hypertopic/Media/ironAge_porphyry_compare.mov).
 
 Technical features
 ------------------
