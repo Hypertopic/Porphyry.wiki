@@ -5,12 +5,12 @@ With Porphyry software, users can explore corpora through several concurrent cat
 Functional features
 -------------------
 
-Used in qualitative document analysis, Porphyry assists the analyst in [experimental reading](http://www.hypertopic.org/Hypertopic/Media/ironAge_porphyry_browse.mov) and in [comparing different analyses](http://www.hypertopic.org/Hypertopic/Media/ironAge_porphyry_compare.mov).
+Used in qualitative document analysis, Porphyry assists the analyst in [experimental reading](http://hypertopic.org/Media/ironAge_porphyry_browse.mov) and in [comparing different analyses](http://hypertopic.org/Media/ironAge_porphyry_compare.mov).
 
 Technical features
 ------------------
 
-Porphyry complies with the [Hypertopic model](http://www.hypertopic.org/) but has a few specificities:
+Porphyry complies with the [Hypertopic model](http://hypertopic.org/) but has a few specificities:
 
 * First, because topic networks in Porphyry are done by the users themselves rather than by computer scientists, we decided to keep the relations between topics simple and use only one kind of them: “topic-inclusion” (which forms a “directed acyclic graph”). Despite its simplicity, this relation type can be used for hyponymy (e.g. “philosopher is a kind of human”), meronymy (e.g. “head is a part of human”), instantiation (e.g. “Socrates is a philosopher”), and even for the most advanced patterns (associations, association links, association roles, etc.).
 * Secondly, because we are more interested in the “sense making” process than in its results, Porphyry traces every situation when a context between two information objects is tied or untied by someone.
@@ -66,9 +66,8 @@ Project Management: Aurélien Bénel
 References
 ----------
 
-- [Software layers for sense makers in humanities](http://publications.tech-cico.fr/67ca5e52a936fd8998a2bfc6cd70c34f)
-- [Semantics for scholarly publications retrieval](http://publications.tech-cico.fr/e737b2eb9d88b15fad5cad731e629a82)
-- [Truth in the Digital Library: From Ontological to Hermeneutical Systems](http://publications.tech-cico.fr/e737b2eb9d88b15fad5cad731e61e41e)
-- [Corpus scientifiques numérisés : Savoirs de référence et points de vue des experts](http://publications.tech-cico.fr/ce329c153e7b8873a03ec0284701e69c)
-- [Expression du point de vue des lecteurs dans les bibliothèques numériques spécialisées](http://publications.tech-cico.fr/e737b2eb9d88b15fad5cad731e65e46d)
-
+- [Software layers for sense makers in humanities](http://publications.icd.utt.fr/67ca5e52a936fd8998a2bfc6cd70c34f)
+- [Semantics for scholarly publications retrieval](http://publications.icd.utt.fr/e737b2eb9d88b15fad5cad731e629a82)
+- [Truth in the Digital Library: From Ontological to Hermeneutical Systems](http://publications.icd.utt.fr/e737b2eb9d88b15fad5cad731e61e41e)
+- [Corpus scientifiques numérisés : Savoirs de référence et points de vue des experts](http://publications.icd.utt.fr/ce329c153e7b8873a03ec0284701e69c)
+- [Expression du point de vue des lecteurs dans les bibliothèques numériques spécialisées](http://publications.icd.utt.fr/e737b2eb9d88b15fad5cad731e65e46d)
