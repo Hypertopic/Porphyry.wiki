@@ -62,6 +62,8 @@ Project Management: Aurélien Bénel
   - Compliance with Hypertopic protocol v2 (Aurélien Bénel, Soufiane Saidi)
      - load performance,
      - syndication of different services (Argos, Cassandre, Steatite...).
+- v7 (2017-present)
+  - Reimplemented as a Web application.
 
 References
 ----------
