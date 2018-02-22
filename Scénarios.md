@@ -51,3 +51,7 @@ Scénario: Consulter le portfolio correspondant au serveur virtuel
  Et un des corpus affichés est "Vitraux - Recensement"
 ```
 - À quoi correspondent les différentes couleurs ? À quoi correspondent les différentes parties de la structure du fichier ?
+- Sur le site de test, mettez en évidence la fonctionnalité choisie.
+- Identifiez l'événement, les données requises et les attentes suites à l'événement. Rédigez les avec la syntaxe ci-dessus (`Soit`, `Quand`, `Alors`).
+- Si des cas très différents se présentent, décrivez plusieurs scénarios. Identifier le contexte commun aux différents cas.
+- Faites évaluer vos scénarios par un autre groupe. Corrigez vos scénarios en conséquence.
