@@ -10,3 +10,8 @@ C'est votre cas ! Pendant tout le semestre, vous allez rejoindre le collectif *H
 2. Sur la page précédente, suivez le lien de démonstration. Le logiciel est très générique : il permet de classifier n'importe quoi. La démonstration concerne son usage pour des œuvres d'art anciennes : les vitraux du département de l'Aube.
 Passez un peu de temps à comprendre le mode de navigation.
 3. Les scénarios étant utilisés pour décrire des "fonctionnalités", repérez la liste des fonctionnalités disponibles. Vous les trouverez dans les tickets (`issues`) de type "fonctionnalités" (`Feature`) fermés ainsi que dans l'historique du code (dans les messages préfixés par `FEATURE`).
+
+
+---
+
+Dans Atom, **install**er les paquetages `language-gherkin-i18n` et `teletype`.
