@@ -1,0 +1,1 @@
+- Dans Atom, installer le paquetage `language-gherkin-i18n`.
