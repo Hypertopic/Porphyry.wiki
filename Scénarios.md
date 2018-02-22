@@ -19,7 +19,7 @@ Passez un peu de temps à comprendre le mode de navigation.
 
 - Vérifiez que vous disposez de l'éditeur "Atom" sur votre ordinateur, sinon installez le. Dans les préférences d'Atom, **install**er les paquetages `language-gherkin-i18n`.
 - Copiez-collez le code suivant dans Atom : 
-```gherkin
+```
 #language: fr
 
 Fonctionnalité: Consulter un portfolio
