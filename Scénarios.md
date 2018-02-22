@@ -14,4 +14,5 @@ Passez un peu de temps à comprendre le mode de navigation.
 
 ---
 
-Dans Atom, **install**er les paquetages `language-gherkin-i18n` et `teletype`.
+- Vérifiez que vous disposez de l'éditeur "Atom" sur votre ordinateur, sinon installez le.
+- Dans les préférences d'Atom, **install**er les paquetages `language-gherkin-i18n` et `teletype`.
