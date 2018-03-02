@@ -11,6 +11,7 @@
 - Placez le scénario que vous avez fait la dernière fois au bon endroit. Lancez les tests. 
   - Corrigez s'il y en a les erreurs de syntaxe dans votre scénario.
   - Repérez les "étapes" à implémenter. Adaptez votre scénario pour réutiliser le plus possible les étapes.
-- Implémentez les étapes de tests de votre scénario. Le langage à utiliser s'appelle "Capybara".
-
+- Implémentez les étapes de tests de votre scénario. 
+  - S'il vous manque des commandes par rapport à l'exemple fourni. Cherchez sur le Web la spécification du DSL ("Domain Specific Language") de "Capybara".
+  - Vérifiez que vous vous limitez à des actions sur l'interface homme-machine et que l'on pourrait quasiment raconter l'étape à un utilisateur.
 
