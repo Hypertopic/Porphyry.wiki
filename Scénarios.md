@@ -8,7 +8,7 @@ C'est votre cas ! Pendant tout le semestre, vous allez rejoindre le collectif *H
 
 # Identifier les fonctionnalités actuelles
 
-1. Consultez la [future version du site vitrine du collectif Hypertopic](https://hypertopic.github.io) et en particulier la page de présentation du logiciel "Porphyry".
+1. Consultez le [site vitrine du collectif Hypertopic](https://hypertopic.github.io) et en particulier la page de présentation du logiciel "Porphyry".
 2. Sur la page précédente, suivez le lien de démonstration. Le logiciel est très générique : il permet de classifier n'importe quoi. La démonstration concerne son usage pour des œuvres d'art anciennes : les vitraux du département de l'Aube.
 Passez un peu de temps à comprendre le mode de navigation.
 3. Les scénarios étant utilisés pour décrire des "fonctionnalités", repérez la liste des fonctionnalités disponibles. Vous les trouverez dans les tickets (`issues`) fermés (`closed`) de type "fonctionnalités" (`Feature`) ainsi que dans l'historique des contributions au code (dans les messages préfixés par `FEATURE`). Ajoutez les de manière collaborative dans [notre bloc-note partagé](https://mypads.framapad.org/mypads/?/mypads/group/if05-ez2rp778/pad/view/fonctionnalites-actuelles-de-porphyry-1644io7ew). Pensez à indiquer la référence de ticket ou l'identifiant de contribution.
