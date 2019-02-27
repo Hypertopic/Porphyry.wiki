@@ -12,7 +12,7 @@ Dans différents onglets :
 
   - ouvrez le [site vitrine du collectif Hypertopic](https://hypertopic.github.io), lisez la page d'accueil puis la page de présentation du logiciel "Porphyry",
   - suivez le lien de démonstration de Porphyry,
-  - ouvrez les [scénarios (fichiers se terminant par `.feature`) créés par les étudiants l'an dernier](https://github.com/Hypertopic/Porphyry/tree/v7/features).
+  - ouvrez les [scénarios](https://github.com/Hypertopic/Porphyry/tree/v7/features) (fichiers se terminant par `.feature`) créés par les étudiants l'an dernier.
 
 Le logiciel Porphyry est très générique : il permet de classifier tout ce que l'on veut. La démonstration concerne son usage pour des œuvres d'art anciennes : les vitraux du département de l'Aube.
 
