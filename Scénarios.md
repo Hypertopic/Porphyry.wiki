@@ -35,4 +35,4 @@ Suivez les scénarios sur le site de démonstration (comme s'il s'agissait d'un 
 
 4. Faudrait-il d'autres scénarios pour illustrer d'autres cas du comportement de la fonctionnalité ? Lesquels ? 
 
-5. Faites évaluer vos scénarios par un autre groupe. Corrigez vos scénarios en conséquence.
+5. Faites évaluer vos scénarios par un autre binôme. Corrigez vos scénarios en conséquence.
