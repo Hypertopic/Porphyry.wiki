@@ -1,3 +1,5 @@
+Ce TP (à faire en binôme) est la première étape (parmi trois) d'un **livrable que vous devrez rendre au plus tard le 17 mars 2019**.
+
 Même si les scénarios d'usage ont vocation à être définis *avant* l'implémentation d'un logiciel (voire même avant la conception des interfaces), il arrive couramment qu'on les définisse *après* : 
 
 - pour améliorer la gestion de la qualité d'un projet existant, 
