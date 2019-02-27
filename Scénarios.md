@@ -33,6 +33,6 @@ Suivez les scénarios sur le site de démonstration (comme s'il s'agissait d'un 
 
 3. En vous inspirant des scénarios et des critères de qualité vus plus haut), écrivez un scénario qui illustre la fonctionnalité choisie.
 
-4. Faudrait-il d'autres scénarios pour illustrer d'autres cas du comportement de la fonctionnalité ? Les quels ? 
+4. Faudrait-il d'autres scénarios pour illustrer d'autres cas du comportement de la fonctionnalité ? Lesquels ? 
 
 5. Faites évaluer vos scénarios par un autre groupe. Corrigez vos scénarios en conséquence.
