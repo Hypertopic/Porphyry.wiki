@@ -1,5 +1,5 @@
 - En navigant dans le projet Porphyry sur GitHub, repérez les endroits où l'on peut voir des petits "coches" vertes (ou des croix rouges). Cliquez dessus. Que signifient-elles ? À l'aide de quel type d'outils automatise-t-on le déclenchement de ces traitements ? Sur quels évènements ?
-- Récupérez les sources de Porphyry.
+- Récupérez les sources de Porphyry (par simple téléchargement ou avec `git` si vous savez déjà l'utiliser).
 - Suivez les instructions (et éventuellement adaptez les avec mon aide, jusqu'à obtenir les mêmes résultats que ceux de l'intégration continue) pour : 
   - installer le logiciel,
   - le lancer,
