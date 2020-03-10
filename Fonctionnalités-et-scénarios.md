@@ -15,7 +15,7 @@ Pour cette séance, il est conseillé de travailler par binôme et régulièreme
 
 ### Scénarios de consultation
 
-Pour disposer de données en nombre suffisant, nous utiliserons ici la démonstration du logiciel pour cataloguer les vitraux de l'Aube.
+Dans cette section, pour disposer d'items et de catégories en nombre suffisant, nous utiliserons les données concernant les vitraux de l'Aube.
 
 1. Consulter les scénarios du [feuilletage d'un portfolio](https://github.com/Hypertopic/Porphyry/blob/v7/features/portfolio_browse.feature). 
 - À quelle fonctionnalité officielle correspondent-ils ?
