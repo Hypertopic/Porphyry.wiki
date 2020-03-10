@@ -2,11 +2,14 @@
 
 Porphyry est un logiciel de catalogage participatif. Dans des domaines d'application très différents, vous allez contribuer à son usage et son amélioration.
 
+Il est conseillé de travailler par binôme et régulièrement de faire le point avec les autres binômes de votre équipe.
+
 ## Fonctionnalités
 
 1. Ouvrez le [site vitrine du collectif Hypertopic](https://hypertopic.org), lisez la page d'accueil puis la page de présentation du logiciel "Porphyry",
 2. Vérifiez que chaque fonctionnalité est formulée selon les deux critères donnés en cours.
 3. Notez dans l'espace de discussion de votre équipe, ce que vous ne comprenez pas. Vos collègues ou vous-mêmes pourront essayer de le reformuler ou de l'expliquer ensuite.
+4. En première approximation et en lien avec votre matrice de la semaine dernière : Quels seraient les items de votre catalogue ? Leurs catégories ? Par quels types de contributeurs seraient-ils produits ? Prévoyez-vous plusieurs "points de vue" ? Discutez en dans votre espace de discussion.
 
 ## Scénarios
 
@@ -24,21 +27,15 @@ Pour disposer de données en nombre suffisant, nous utiliserons ici la démonstr
 
 Pour tester sereinement les scénarios d'édition, nous allons [installer nos propres serveurs Porphyry (*frontend*) et Argos (*backend*)](https://github.com/Hypertopic/Porphyry/blob/v7/README.md).
 
+#### Rédaction d'un scénario de "fix"
+
 1. Créez un item.
 2. Suivez le déroulement du scénario de création d'attributs.
-3. Consultez le ticket de dysfonctionnement #53 et faites l'expérience du problème.
-4. Ajoutez à la   
+3. Consultez le [ticket #143](https://github.com/Hypertopic/Porphyry/issues/143) et faites l'expérience du dysfonctionnement.
+4. Ajoutez à la description de cette fonctionnalité un second scénario anticipant la résolution du dysfonctionnement.
 
-https://github.com/Hypertopic/Porphyry/issues/143
+#### Rédaction d'un scénario pour une fonctionnalité
 
-# Rédiger des scénarios pour une fonctionnalité existante
-
-1. Dans la liste des fonctionnalités "officielles", repérez celles qui ne font encore l'objet d'aucun scénario. Choisissez-en une. 
-
-2. Vérifiez que vous disposez de l'éditeur "Atom" sur votre ordinateur, sinon installez le. Dans les préférences d'Atom, **install**er les paquetages `language-gherkin-i18n`. Créez un fichier en `.feature`. 
-
-3. En vous inspirant des scénarios et des critères de qualité vus plus haut), écrivez un scénario qui illustre la fonctionnalité choisie.
-
-4. Faudrait-il d'autres scénarios pour illustrer d'autres cas du comportement de la fonctionnalité ? Lesquels ? 
-
-5. Faites évaluer vos scénarios par un autre binôme. Corrigez vos scénarios en conséquence.
+1. Créez un point de vue et quelques catégories, puis à partir de votre item, référencez les.
+2. Rédigez un scénario correspondant à la fonctionnalité de description d'un item avec une catégorie.
+3. Cherchez des ticket décrivant un dysfonctionnement de cette fonctionnalité. Que pourriez-vous faire ici également ?
