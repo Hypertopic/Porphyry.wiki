@@ -1,5 +1,3 @@
-Ce TP (à faire en binôme) est la première étape (parmi trois) d'un **livrable que vous devrez rendre au plus tard le 17 mars 2019**.
-
 Même si les scénarios d'usage ont vocation à être définis *avant* l'implémentation d'un logiciel (voire même avant la conception des interfaces), il arrive couramment qu'on les définisse *après* : 
 
 - pour améliorer la gestion de la qualité d'un projet existant, 
@@ -10,13 +8,13 @@ C'est votre cas ! Pendant tout le semestre, vous allez rejoindre le collectif *H
 
 # S'approprier les scénarios existants et le logiciel
 
+Le logiciel Porphyry est très générique : il permet de classifier tout ce que l'on veut. La démonstration concerne son usage pour des œuvres d'art anciennes : les vitraux du département de l'Aube.
+
 Dans différents onglets :
 
-  - ouvrez le [site vitrine du collectif Hypertopic](https://hypertopic.github.io), lisez la page d'accueil puis la page de présentation du logiciel "Porphyry",
+  - ouvrez le [site vitrine du collectif Hypertopic](https://hypertopic.org), lisez la page d'accueil puis la page de présentation du logiciel "Porphyry",
   - suivez à partir de la page de Porphyry le lien de démonstration,
-  - ouvrez les [scénarios](https://github.com/Hypertopic/Porphyry/tree/v7/features) (fichiers se terminant par `.feature`) créés par les étudiants l'an dernier.
-
-Le logiciel Porphyry est très générique : il permet de classifier tout ce que l'on veut. La démonstration concerne son usage pour des œuvres d'art anciennes : les vitraux du département de l'Aube.
+  - ouvrez les [scénarios](https://github.com/Hypertopic/Porphyry/tree/v7/features) (fichiers se terminant par `.feature`).
 
 Suivez les scénarios sur le site de démonstration (comme s'il s'agissait d'un manuel d'utilisation). Pour chacun de ces scénarios, évaluez sa qualité : 
 - Est-il bien rédigé pour les usagers et non pour l'équipe de développement ?
