@@ -1,11 +1,3 @@
-Même si les scénarios d'usage ont vocation à être définis *avant* l'implémentation d'un logiciel (voire même avant la conception des interfaces), il arrive couramment qu'on les définisse *après* : 
-
-- pour améliorer la gestion de la qualité d'un projet existant, 
-- pour se familiariser avec le logiciel à améliorer (lors par exemple d'un recrutement),
-- pour se familiariser avec la syntaxe et les outils de définition des scénarios.
-
-C'est votre cas ! Pendant tout le semestre, vous allez rejoindre le collectif *Hypertopic* et allez contribuer à l'amélioration du logiciel *Porphyry*. Vous travaillerez en plusieurs équipes, chacune dans un domaine d'application très différent (avec des "parties prenantes" différentes, travaillant à l'UTT ou à l'extérieur).
-
 # S'approprier le logiciel à travers ses fonctionnalités et ses scénarios
 
 Porphyry est un logiciel de catalogage participatif. Dans des domaines d'application très différents, vous allez contribuer à son usage et son amélioration.
