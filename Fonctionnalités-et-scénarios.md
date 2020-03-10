@@ -1,8 +1,8 @@
 # S'approprier le logiciel à travers ses fonctionnalités et ses scénarios
 
-Porphyry est un logiciel de catalogage participatif. Dans des domaines d'application très différents, vous allez contribuer à son usage et son amélioration.
+Porphyry est un logiciel générique de catalogage participatif. Vous allez contribuer à son usage dans des domaines très divers et allez pouvoir l'améliorer en ajoutant des fonctionnalités et des corrections.
 
-Il est conseillé de travailler par binôme et régulièrement de faire le point avec les autres binômes de votre équipe.
+Pour cette séance, il est conseillé de travailler par binôme et régulièrement de faire le point avec les autres binômes de votre équipe.
 
 ## Fonctionnalités
 
