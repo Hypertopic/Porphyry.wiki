@@ -6,11 +6,24 @@ Porphyry est un logiciel de catalogage participatif. Dans des domaines d'applica
 
 1. Ouvrez le [site vitrine du collectif Hypertopic](https://hypertopic.org), lisez la page d'accueil puis la page de présentation du logiciel "Porphyry",
 2. Vérifiez que chaque fonctionnalité est formulée selon les deux critères donnés en cours.
-3. Si la formulation d'une fonctionnalité n'est pas claire, notez pourquoi dans l'espace de discussion de votre équipe. Vous proposerez plus tard une meilleure formulation.
+3. Notez dans l'espace de discussion de votre équipe, ce que vous ne comprenez pas. Vos collègues ou vous-mêmes pourront essayer de le reformuler ou de l'expliquer ensuite.
 
 ## Scénarios
 
-Vous allez maintenant expérimenter quelques unes des fonctionnalités de Porphyry sur le site de démonstration (dont le domaine d'application est le catalogage participatif des vitraux de l'Aube).
+### Scénarios de consultation
+
+Pour disposer de données en nombre suffisant, nous utiliserons ici la démonstration du logiciel pour cataloguer les vitraux de l'Aube.
+
+1. Consulter les scénarios du [feuilletage d'un portfolio](https://github.com/Hypertopic/Porphyry/blob/v7/features/portfolio_browse.feature). 
+- À quelle fonctionnalité officielle correspondent-ils ?
+- Suivez le déroulement des scénarios en les testant pas à pas sur le [site de démonstration](http://vitraux.porphyry.org/).
+2. Faites de même avec celui correspondant à la [consultation d'items similaires à un premier item](https://github.com/Hypertopic/Porphyry/blob/v7/features/items_with_same_topic.feature), sachant que l'item dont il est question est [ici](http://vitraux.porphyry.org/item/Vitraux%20-%20Bénel/8a1750b17b11944108efaac593f4448e4e9f966b).
+
+
+Dans cette partie vous allez expérimenter des fonctionnalités de Porphyry 
+
+
+sur le site de démonstration (dont le domaine d'application est le catalogage participatif des vitraux de l'Aube).
 
 Ouvrez dans deux onglets différents de votre navigateur : 
 - le lien `Essayer en ligne` à partir de la page "vitrine" de Porphyry,
@@ -18,7 +31,7 @@ Ouvrez dans deux onglets différents de votre navigateur :
 
 Les scénarios, au format Gherkin (version française), sont disponibles dans le dossier `features`.
 
-Suivez le déroulement des scénarios (en commençant par `portfolio_browse`) en les testant pas à pas sur le site de démonstration . Pour chacun de ces scénarios, vérifiez qu'ils suivent les critères indiqués au tableau.
+ . Pour chacun de ces scénarios, vérifiez qu'ils suivent les critères indiqués au tableau.
 
 # Rédiger des scénarios pour une fonctionnalité existante
 
