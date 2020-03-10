@@ -8,30 +8,25 @@ C'est votre cas ! Pendant tout le semestre, vous allez rejoindre le collectif *H
 
 # S'approprier le logiciel à travers ses fonctionnalités et ses scénarios
 
-Le logiciel Porphyry est très générique : il permet de classifier tout ce que l'on veut. La démonstration concerne son usage pour des œuvres d'art anciennes : les vitraux du département de l'Aube.
+Porphyry est un logiciel de catalogage participatif. Dans des domaines d'application très différents, vous allez contribuer à son usage et son amélioration.
 
 ## Fonctionnalités
 
 1. Ouvrez le [site vitrine du collectif Hypertopic](https://hypertopic.org), lisez la page d'accueil puis la page de présentation du logiciel "Porphyry",
 2. Vérifiez que chaque fonctionnalité est formulée selon les deux critères donnés en cours.
-3. Si la formulation d'une fonctionnalité n'est pas claire, notez pourquoi. Vous proposerez plus tard une meilleure formulation.
+3. Si la formulation d'une fonctionnalité n'est pas claire, notez pourquoi dans l'espace de discussion de votre équipe. Vous proposerez plus tard une meilleure formulation.
 
 ## Scénarios
 
-Suivez dans deux onglets différents de votre navigateur : 
-- le lien `Essayer en ligne`,
+Vous allez maintenant expérimenter quelques unes de ces fonctionnalités dans le domaine d'application du site de démonstration (catalogue participatif des vitraux de l'Aube).
+
+Ouvrez dans deux onglets différents de votre navigateur : 
+- le lien `Essayer en ligne` à partir de la page "vitrine" de Porphyry,
 - l'entrepôt `Porphyry` sur GitHub.
 
-Les scénarios, au format Gherkin, sont disponibles dans le dossier `features`.
+Les scénarios, au format Gherkin (version française), sont disponibles dans le dossier `features`.
 
-Suivez le déroulement des scénarios sur le site de démonstration (comme s'il s'agissait d'un manuel d'utilisation). Pour chacun de ces scénarios, évaluez sa qualité : 
-- Est-il bien rédigé pour les usagers et non pour l'équipe de développement ?
-- Décrit-il bien un cas précis et réaliste ?
-- Est-il "minimal" pour expliquer la fonctionnalité ou est-ce que certaines étapes ou données pourraient être supprimées ?
-- Reste-t-il valable même si l'interface change mais que la fonctionnalité demeure ?
-- Les conditions du scénario restent-elles valables si on suit le scénario plusieurs fois ? si on suit d'autres scénarios ?
-- Les conditions du scénario restent-elles valables si on ajoute des données sur le serveur ?
-- La fonctionnalité du scénario correspond-t-elle à une fonctionnalité "officielle" du logiciel ?
+Suivez le déroulement des scénarios sur le site de démonstration (comme s'il s'agissait d'un manuel d'utilisation). Pour chacun de ces scénarios, vérifiez qu'ils suivent les critères indiqués au tableau.
 
 # Rédiger des scénarios pour une fonctionnalité existante
 
