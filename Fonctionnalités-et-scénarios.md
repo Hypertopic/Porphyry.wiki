@@ -18,7 +18,7 @@ Ouvrez dans deux onglets différents de votre navigateur :
 
 Les scénarios, au format Gherkin (version française), sont disponibles dans le dossier `features`.
 
-Suivez le déroulement des scénarios sur le site de démonstration (comme s'il s'agissait d'un manuel d'utilisation). Pour chacun de ces scénarios, vérifiez qu'ils suivent les critères indiqués au tableau.
+Suivez le déroulement des scénarios (en commençant par `portfolio_browse`) en les testant pas à pas sur le site de démonstration . Pour chacun de ces scénarios, vérifiez qu'ils suivent les critères indiqués au tableau.
 
 # Rédiger des scénarios pour une fonctionnalité existante
 
