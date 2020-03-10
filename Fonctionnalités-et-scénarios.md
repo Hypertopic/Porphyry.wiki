@@ -17,21 +17,19 @@ Pour disposer de données en nombre suffisant, nous utiliserons ici la démonstr
 1. Consulter les scénarios du [feuilletage d'un portfolio](https://github.com/Hypertopic/Porphyry/blob/v7/features/portfolio_browse.feature). 
 - À quelle fonctionnalité officielle correspondent-ils ?
 - Suivez le déroulement des scénarios en les testant pas à pas sur le [site de démonstration](http://vitraux.porphyry.org/).
+- Vérifiez qu'ils suivent les critères indiqués au tableau.
 2. Faites de même avec celui correspondant à la [consultation d'items similaires à un premier item](https://github.com/Hypertopic/Porphyry/blob/v7/features/items_with_same_topic.feature), sachant que l'item dont il est question est [ici](http://vitraux.porphyry.org/item/Vitraux%20-%20Bénel/8a1750b17b11944108efaac593f4448e4e9f966b).
 
+### Scénarios d'édition
 
-Dans cette partie vous allez expérimenter des fonctionnalités de Porphyry 
+Pour tester sereinement les scénarios d'édition, nous allons [installer nos propres serveurs Porphyry (*frontend*) et Argos (*backend*)](https://github.com/Hypertopic/Porphyry/blob/v7/README.md).
 
+1. Créez un item.
+2. Suivez le déroulement du scénario de création d'attributs.
+3. Consultez le ticket de dysfonctionnement #53 et faites l'expérience du problème.
+4. Ajoutez à la   
 
-sur le site de démonstration (dont le domaine d'application est le catalogage participatif des vitraux de l'Aube).
-
-Ouvrez dans deux onglets différents de votre navigateur : 
-- le lien `Essayer en ligne` à partir de la page "vitrine" de Porphyry,
-- l'entrepôt `Porphyry` sur GitHub.
-
-Les scénarios, au format Gherkin (version française), sont disponibles dans le dossier `features`.
-
- . Pour chacun de ces scénarios, vérifiez qu'ils suivent les critères indiqués au tableau.
+https://github.com/Hypertopic/Porphyry/issues/143
 
 # Rédiger des scénarios pour une fonctionnalité existante
 
