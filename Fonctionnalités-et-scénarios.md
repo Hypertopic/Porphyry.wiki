@@ -10,7 +10,7 @@ Porphyry est un logiciel de catalogage participatif. Dans des domaines d'applica
 
 ## Scénarios
 
-Vous allez maintenant expérimenter quelques unes de ces fonctionnalités dans le domaine d'application du site de démonstration (catalogue participatif des vitraux de l'Aube).
+Vous allez maintenant expérimenter quelques unes des fonctionnalités de Porphyry sur le site de démonstration (dont le domaine d'application est le catalogage participatif des vitraux de l'Aube).
 
 Ouvrez dans deux onglets différents de votre navigateur : 
 - le lien `Essayer en ligne` à partir de la page "vitrine" de Porphyry,
