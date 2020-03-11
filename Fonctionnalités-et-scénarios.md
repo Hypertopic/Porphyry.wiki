@@ -49,8 +49,8 @@ Attention, comme le serveur de test est partagé avec tous les autres développe
 
 1. Pour chaque primitive de Porphyry, indiquez comment vous l'instancieriez dans votre projet : 
 
-    Primitive               | Nom en français   | Usage
-    ----------------- | -------------------|--------
+    Primitive               | Nom en français   | Usage | Dans votre projet
+    ----------------- | -------------------|-------- | --------------
      `Item`                   | item                        | Ce que l'on catalogue
      `Corpus`              | corpus                  | Ensemble plus ou moins cohérent d'items
      `Attribute`           | attribut                  | Élément consensuel de description de l'item 
