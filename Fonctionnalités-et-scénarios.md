@@ -2,7 +2,7 @@
 
 Porphyry est un logiciel générique de catalogage participatif. Vous allez contribuer à son usage dans des domaines très divers et allez pouvoir l'améliorer en ajoutant des fonctionnalités et des corrections.
 
-Pour cette séance, il est conseillé de travailler par binôme et régulièrement de faire le point avec les autres binômes de votre équipe.
+Pour cette séance, il est conseillé de travailler par binôme et de faire le point régulièrement avec les autres binômes de votre équipe.
 
 ## Fonctionnalités
 
@@ -11,21 +11,24 @@ Pour cette séance, il est conseillé de travailler par binôme et régulièreme
 3. Notez dans l'espace de discussion de votre équipe, ce que vous ne comprenez pas. Vos collègues ou vous-mêmes pourront essayer de le reformuler ou de l'expliquer ensuite.
 4. En première approximation et en lien avec votre matrice de la semaine dernière : Quels seraient les items de votre catalogue ? Leurs catégories ? Par quels types de contributeurs seraient-ils produits ? Prévoyez-vous plusieurs "points de vue" ? Discutez en dans votre espace de discussion.
 
-## Scénarios
-
-### Scénarios de consultation
+## Scénarios de consultation
 
 Dans cette section, pour disposer d'items et de catégories en nombre suffisant, nous utiliserons les données concernant les vitraux de l'Aube.
 
-1. Consulter les scénarios du [feuilletage d'un portfolio](https://github.com/Hypertopic/Porphyry/blob/v7/features/portfolio_browse.feature). 
-- À quelle fonctionnalité officielle correspondent-ils ?
-- Suivez le déroulement des scénarios en les testant pas à pas sur le [site de démonstration](http://vitraux.porphyry.org/).
-- Vérifiez qu'ils suivent les critères indiqués au tableau.
+1. Consulter les [scénarios du feuilletage d'un portfolio](https://github.com/Hypertopic/Porphyry/blob/v7/features/portfolio_browse.feature). 
+    - À quelle fonctionnalité officielle correspondent-ils ?
+    - Suivez le déroulement des scénarios en les testant pas à pas sur le [site en production](http://vitraux.porphyry.org/).
+    - Vérifiez qu'ils suivent les critères indiqués au tableau.
 2. Faites de même avec celui correspondant à la [consultation d'items similaires à un premier item](https://github.com/Hypertopic/Porphyry/blob/v7/features/items_with_same_topic.feature), sachant que l'item dont il est question est [ici](http://vitraux.porphyry.org/item/Vitraux%20-%20Bénel/8a1750b17b11944108efaac593f4448e4e9f966b).
 
-### Scénarios d'édition
+## Scénarios d'édition
 
-Pour tester sereinement les scénarios d'édition, nous allons [installer nos propres serveurs Porphyry (*frontend*) et Argos (*backend*)](https://github.com/Hypertopic/Porphyry/blob/v7/README.md).
+Pour tester les scénarios d'édition, nous allons utiliser notre propre serveur Porphyry (*frontend*) configuré de telle sorte qu'il interroge le serveur Argos (*backend*) de test : 
+
+    docker run -p 3000:80 benel/porphyry
+
+Vous devez voir à peu près la même quantité de données que précédemment (mais de qualité un peu inférieures).
+Attention, comme le serveur de test est partagé avec tous les autres développeurs, il y a quelques règles à respecter : vous pouvez ajouter des données mais ne supprimez pas ou ne modifiez des données existantes au risque de causer des problèmes aux autres développeurs (notamment pour leurs tests).
 
 #### Rédaction d'un scénario de "fix"
 
@@ -39,3 +42,6 @@ Pour tester sereinement les scénarios d'édition, nous allons [installer nos pr
 1. Créez un point de vue et quelques catégories, puis à partir de votre item, référencez les.
 2. Rédigez un scénario correspondant à la fonctionnalité de description d'un item avec une catégorie.
 3. Cherchez des ticket décrivant un dysfonctionnement de cette fonctionnalité. Que pourriez-vous faire ici également ?
+
+
+Pour tester sereinement les scénarios d'édition, nous allons [installer nos propres serveurs Porphyry (*frontend*) et Argos (*backend*)](https://github.com/Hypertopic/Porphyry/blob/v7/README.md).
