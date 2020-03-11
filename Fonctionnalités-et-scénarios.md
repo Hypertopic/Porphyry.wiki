@@ -4,7 +4,7 @@ Porphyry est un logiciel générique de catalogage participatif. Vous allez cont
 
 Pour cette séance, il est conseillé de travailler par binôme et de faire le point régulièrement avec les autres binômes de votre équipe.
 
-## Fonctionnalités
+## Découverte des fonctionnalités
 
 1. Ouvrez le [site vitrine du collectif Hypertopic](https://hypertopic.org), lisez la page d'accueil puis la page de présentation du logiciel "Porphyry",
 2. Vérifiez que chaque fonctionnalité est formulée selon les deux critères donnés en cours.
@@ -12,6 +12,8 @@ Pour cette séance, il est conseillé de travailler par binôme et de faire le p
 4. En première approximation et en lien avec votre matrice de la semaine dernière : Quels seraient les items de votre catalogue ? Leurs catégories ? Par quels types de contributeurs seraient-ils produits ? Prévoyez-vous plusieurs "points de vue" ? Discutez en dans votre espace de discussion.
 
 ## Scénarios de consultation
+
+### Lecture de scénarios
 
 Dans cette section, pour disposer d'items et de catégories en nombre suffisant, nous utiliserons les données concernant les vitraux de l'Aube.
 
