@@ -43,7 +43,7 @@ Attention, comme le serveur de test est partagé avec tous les autres développe
 2. Rédigez un scénario correspondant à la fonctionnalité de description d'un item avec une catégorie.
 3. Cherchez des ticket décrivant un dysfonctionnement de cette fonctionnalité. Que pourriez-vous faire ici également ?
 
-### Suite du projet
+### Mise en place d'une preuve de concept
 
 1. Pour chaque primitive de Porphyry, indiquez comment vous l'instancieriez dans votre projet : 
 
