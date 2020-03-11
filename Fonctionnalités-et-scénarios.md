@@ -17,7 +17,7 @@ Pour cette séance, il est conseillé de travailler par binôme et de faire le p
 
 Dans cette section, pour disposer d'items et de catégories en nombre suffisant, nous utiliserons les données concernant les vitraux de l'Aube.
 
-1. Consulter les [scénarios du feuilletage d'un portfolio](https://github.com/Hypertopic/Porphyry/blob/v7/features/portfolio_browse.feature). 
+1. Consultez les [scénarios du feuilletage d'un portfolio](https://github.com/Hypertopic/Porphyry/blob/v7/features/portfolio_browse.feature). 
     - À quelle fonctionnalité officielle correspondent-ils ?
     - Suivez le déroulement des scénarios en les testant pas à pas sur le [site en production](http://vitraux.porphyry.org/).
     - Vérifiez qu'ils suivent les critères indiqués au tableau.
@@ -61,6 +61,6 @@ Attention, comme le serveur de test est partagé avec tous les autres développe
      `Viewpoint`         | point de vue          | Regroupement des rubriques portées par le même groupe de personnes et faisant "système" (notamment par une organisation hiérarchique des rubriques)
      `User`                  | portfolio                 | Combinaison cohérente de points de vue et de corpus pour un usage donné 
 
-2. [Installez]((https://github.com/Hypertopic/Porphyry/blob/v7/README.md)) votre propre Argos (*backend*) et configurer Porphyry (*frontend*) pour qu'il s'y connecte. 
+2. [Installez]((https://github.com/Hypertopic/Porphyry/blob/v7/README.md)) votre propre Argos (*backend*) et configurez Porphyry (*frontend*) pour qu'il s'y connecte. 
 
 3. Commencez à ajouter des données qui illustrent ce que vous obtiendriez dans votre projet.
