@@ -30,18 +30,35 @@ Pour tester les scénarios d'édition, nous allons utiliser notre propre serveur
 Vous devez voir à peu près la même quantité de données que précédemment (mais de qualité un peu inférieures).
 Attention, comme le serveur de test est partagé avec tous les autres développeurs, il y a quelques règles à respecter : vous pouvez ajouter des données mais ne supprimez pas ou ne modifiez des données existantes au risque de causer des problèmes aux autres développeurs (notamment pour leurs tests).
 
-#### Rédaction d'un scénario de "fix"
+### Rédaction d'un scénario de "fix"
 
 1. Créez un item.
-2. Suivez le déroulement du scénario de création d'attributs.
+2. Suivez le déroulement du scénario de création d'attributs ⚠️.
 3. Consultez le [ticket #143](https://github.com/Hypertopic/Porphyry/issues/143) et faites l'expérience du dysfonctionnement.
 4. Ajoutez à la description de cette fonctionnalité un second scénario anticipant la résolution du dysfonctionnement.
 
-#### Rédaction d'un scénario pour une fonctionnalité
+### Rédaction d'un scénario pour une fonctionnalité
 
 1. Créez un point de vue et quelques catégories, puis à partir de votre item, référencez les.
 2. Rédigez un scénario correspondant à la fonctionnalité de description d'un item avec une catégorie.
 3. Cherchez des ticket décrivant un dysfonctionnement de cette fonctionnalité. Que pourriez-vous faire ici également ?
 
+### Suite du projet
 
-Pour tester sereinement les scénarios d'édition, nous allons [installer nos propres serveurs Porphyry (*frontend*) et Argos (*backend*)](https://github.com/Hypertopic/Porphyry/blob/v7/README.md).
+1. Pour chaque primitive de Porphyry, indiquez comment vous l'instancieriez dans votre projet : 
+
+    Primitive               | Nom en français   | Usage
+    ----------------- | -------------------|--------
+     `Item`                   | item                        | Ce que l'on catalogue
+     `Corpus`              | corpus                  | Ensemble plus ou moins cohérent d'items
+     `Attribute`           | attribut                  | Élément consensuel de description de l'item 
+     `AttributeName` | nom d'attribut       | ex : "auteur", "lieu", "date" (s'ils sont consensuels), "licence", "vignette"... 
+     `AttributeValue`  | valeur d'attribut    | ex : `Tartempion`, `Troyes`, `2018`, `1914/8`...
+     `Resource`          | ressource             | Contenu documentaire principal d'un item (image, texte, page Web, etc.)
+     `Topic`                 | rubrique / catégorie | Élément de description de plusieurs items dépendant du point de vue d'une personne ou d'un groupe de personnes
+     `Viewpoint`         | point de vue          | Regroupement des rubriques portées par le même groupe de personnes et faisant "système" (notamment par une organisation hiérarchique des rubriques)
+     `User`                  | portfolio                 | Combinaison cohérente de points de vue et de corpus pour un usage donné 
+
+2. [Installez]((https://github.com/Hypertopic/Porphyry/blob/v7/README.md)) votre propre Argos (*backend*) et configurer Porphyry (*frontend*) pour qu'il s'y connecte. 
+
+3. Commencez à ajouter des données qui illustrent ce que vous obtiendriez dans votre projet.
