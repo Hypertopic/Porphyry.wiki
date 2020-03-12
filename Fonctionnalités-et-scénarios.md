@@ -39,7 +39,7 @@ Attention, comme le serveur de test est partagé avec tous les autres développe
     ```gherkin
     #language: fr
 
-     Fonctionnalité: Créer un item
+     Fonctionnalité: Décrire un item à l’aide d’attributs
 
      Scénario:
        Soit un item en cours de création
@@ -55,7 +55,8 @@ Attention, comme le serveur de test est partagé avec tous les autres développe
 
 1. Créez un point de vue et quelques catégories, puis à partir de votre item, référencez les.
 2. Rédigez un scénario correspondant à la fonctionnalité de description d'un item avec une catégorie.
-3. Cherchez des ticket décrivant un dysfonctionnement de cette fonctionnalité. Que pourriez-vous faire ici également ?
+3. D'après la liste des fonctionnalités et vos essais sur le logiciel, y a-t-il d'autres cas ? Nommez les puis écrivez un scénario pour chacun.
+4. Cherchez des ticket décrivant un dysfonctionnement de cette fonctionnalité. Que pourriez-vous faire ici également ?
 
 ## Mise en place d'une preuve de concept
 
