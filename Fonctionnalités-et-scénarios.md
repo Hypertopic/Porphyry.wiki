@@ -74,6 +74,6 @@ Attention, comme le serveur de test est partagé avec tous les autres développe
      `Viewpoint`         | point de vue          | Regroupement des rubriques portées par le même groupe de personnes et faisant "système" (notamment par une organisation hiérarchique des rubriques)
      `User`                  | portfolio                 | Combinaison cohérente de points de vue et de corpus pour un usage donné 
 
-2. [Installez]((https://github.com/Hypertopic/Porphyry/blob/v7/README.md)) votre propre Argos (*backend*) et configurez Porphyry (*frontend*) pour qu'il s'y connecte. 
+2. [Installez](https://github.com/Hypertopic/Porphyry/blob/v7/README.md) votre propre Argos (*backend*) et configurez Porphyry (*frontend*) pour qu'il s'y connecte. 
 
 3. Commencez à ajouter des données qui illustrent ce que vous obtiendriez dans votre projet.
