@@ -29,6 +29,7 @@ Pour tester les scénarios d'édition, nous allons utiliser notre propre serveur
 
     docker run -p 3000:80 benel/porphyry
 
+Porphyry est désormais disponible à l'adresse http://localhost:3000
 Vous devez voir à peu près la même quantité de données que précédemment (mais de qualité un peu inférieures).
 Attention, comme le serveur de test est partagé avec tous les autres développeurs, il y a quelques règles à respecter : vous pouvez ajouter des données mais ne supprimez pas ou ne modifiez des données existantes au risque de causer des problèmes aux autres développeurs (notamment pour leurs tests).
 
