@@ -34,8 +34,7 @@ Attention, comme le serveur de test est partagé avec tous les autres développe
 
 ### Rédaction d'un scénario de "fix"
 
-1. Créez un item.
-2. Suivez le déroulement du scénario de création d'attributs ⚠️.
+1. Sur l'environnement de test que vous venez de mettre en place, déroulez le scénario ci-dessous :
 
     ```gherkin
     #language: fr
