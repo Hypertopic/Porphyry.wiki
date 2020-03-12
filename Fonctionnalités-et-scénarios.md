@@ -6,7 +6,7 @@ Pour cette séance, il est conseillé de travailler par binôme et de faire le p
 
 ## Découverte des fonctionnalités
 
-1. Ouvrez le [site vitrine du collectif Hypertopic](https://hypertopic.org), lisez la page d'accueil puis la page de présentation du logiciel "Porphyry",
+1. Ouvrez le [site vitrine du collectif Hypertopic](https://hypertopic.org), lisez la page d'accueil puis la page de présentation du logiciel "Porphyry".
 2. Vérifiez que chaque fonctionnalité est formulée selon les deux critères donnés en cours.
 3. Notez dans l'espace de discussion de votre équipe, ce que vous ne comprenez pas. Vos collègues ou vous-mêmes pourront essayer de le reformuler ou de l'expliquer ensuite.
 4. En première approximation et en lien avec votre matrice de la semaine dernière : Quels seraient les items de votre catalogue ? Leurs catégories ? Par quels types de contributeurs seraient-ils produits ? Prévoyez-vous plusieurs "points de vue" ? Discutez en dans votre espace de discussion.
@@ -36,8 +36,21 @@ Attention, comme le serveur de test est partagé avec tous les autres développe
 
 1. Créez un item.
 2. Suivez le déroulement du scénario de création d'attributs ⚠️.
+
+    ```gherkin
+    #language: fr
+
+     Fonctionnalité: Créer un item
+
+     Scénario:
+       Soit un item en cours de création
+       Et l'utilisateur "alice" connecté
+       Quand l'utilisateur indique "Musée de Vauluisant, Troyes" comme valeur de l'attribut "spatial"
+       Alors la valeur de l'attribut "spatial" est "Musée de Vauluisant, Troyes"
+     ```
+
 3. Consultez le [ticket #143](https://github.com/Hypertopic/Porphyry/issues/143) et faites l'expérience du dysfonctionnement.
-4. Ajoutez à la description de cette fonctionnalité un second scénario anticipant la résolution du dysfonctionnement.
+4. Ajoutez à la description de cette fonctionnalité un second scénario anticipant la résolution du dysfonctionnement (notez le dans votre espace de discussion et comparez vos propositions).
 
 ### Rédaction d'un scénario pour une fonctionnalité
 
