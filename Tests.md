@@ -19,7 +19,7 @@ Normalement `git status` doit vous dire :
 
 ### 3. Mettre en place son environnement de test
 
-* Vous utilisez "Docker Toolbox" (sous Windows Home) ?
+#### Vous utilisez "Docker Toolbox" (sous Windows Home) ?
 
 Affichez l'adresse IP de votre machine du point de vue de votre machine virtuelle : 
 
@@ -37,7 +37,7 @@ Une fois que cela fonctionne, créez un alias (sans l'option `retry`) :
 
     alias cucumber='run --rm --volume "$(pwd)":/app --tty --env APP_HOST="http://192.168.99.1:3000" benel/cucumber-capybara'
 
-* Vous utilisez un docker plus "standard" ?
+#### Vous utilisez un docker plus "standard" ?
 
 Lancez le résultat de la commande suivante :
 
