@@ -1,20 +1,53 @@
-1. En navigant dans le projet Porphyry sur GitHub, repérez les endroits où l'on peut voir des petites coches vertes (ou des croix rouges). Cliquez dessus. Que signifient-elles ? À l'aide de quel type d'outils automatise-t-on le déclenchement de ces traitements ? Sur quels évènements ?
+## Préparer votre poste de travail
 
-2. Cherchez l'emplacement des tests dans le code. 
-  - Comment s'articulent-ils avec les scénarios ?
-  - Interprétez chacune des "étapes" de tests. 
-    - Pourquoi certaines sont vides ?
-    - À quoi cela sert-il que certaines soient "en suspens" ?
+### 1. Sauvegarder vos modifications et revenir à la dernière révision officielle
 
-3. Récupérez les sources de Porphyry (par simple téléchargement ou avec `git` si vous savez déjà l'utiliser).
+Au cas où vous auriez fait des modifications hors-commits et/ou de nouveaux commits (dans une branche) ou encore que vous auriez fait un clone il y a longtemps :
 
-4. En suivant les instructions données, lancez l'installation de Porphyry. Pendant ce temps, passez à la prochaine étape.
+    git stash
+    git checkout v7
+    git pull
 
-5. Placez le scénario que vous avez fait la dernière fois au bon endroit. Lancez les tests avec `cucumber <NOM_DU_FICHIER>`. 
-  - Corrigez s'il y en a les erreurs de syntaxe dans votre scénario.
-  - Repérez les "étapes" à implémenter. Adaptez votre scénario pour réutiliser le plus possible les étapes.
+Normalement `git status` doit vous dire : 
 
-6. Lancez Porphyry. Pendant ce temps, passez à la prochaine étape.
+    On branch v7
+    Your branch is up to date with 'origin/v7'.
 
-7. Implémentez les étapes de tests de votre scénario. 
-  - S'il vous manque des commandes par rapport à l'exemple fourni. Cherchez sur le Web la spécification du DSL ("Domain Specific Language") de "Capybara".
+### 2. Lancer une version modifiable de Porphyry
+
+    npm start
+
+### 3. Mettre en place son environnement de test
+
+* Vous utilisez "Docker Toolbox" (sous Windows Home) ?
+
+Affichez l'adresse IP de votre machine du point de vue de votre machine virtuelle : 
+
+    ipconfig
+
+L'adresse se trouve dans la section `Carte Ethernet VirtualBox` à la ligne `Adresse IPv4`. Si elle est différente de `192.168.99.1`, il faudra par la suite remplacer cette dernière par la véritable adresse. 
+
+Lancez le résultat de la commande suivante :
+
+    docker run --rm --volume "$(pwd)":/app --tty --env APP_HOST="http://192.168.99.1:3000" benel/cucumber-capybara --retry 2
+
+Normalement certaines étapes doivent prendre quelques secondes et passer au "vert". Les scénarios peuvent être en réussis (`passed`), en attente d'implémentation (`pending`), instables (`flaky`), mais pas échoués (`failed`).
+
+Une fois que cela fonctionne, créez un alias (sans l'option `retry`) : 
+
+    alias cucumber='run --rm --volume "$(pwd)":/app --tty --env APP_HOST="http://192.168.99.1:3000" benel/cucumber-capybara'
+
+* Vous utilisez un docker plus "standard" ?
+
+Lancez le résultat de la commande suivante :
+
+    docker run --rm --volume "$(pwd)":/app --tty --env APP_HOST="http://$(hostname):3000" benel/cucumber-capybara --retry 2
+
+Normalement certaines étapes doivent prendre quelques secondes et passer au "vert". Les scénarios peuvent être en réussis (`passed`), en attente d'implémentation (`pending`), instables (`flaky`), mais pas échoués (`failed`).
+
+Une fois que cela fonctionne, créez un alias (sans l'option `retry`) : 
+
+    alias cucumber='docker run --rm --volume "$(pwd)":/app --tty --env APP_HOST="http://$(hostname):3000" benel/cucumber-capybara'
+
+## Expérimenter le cycle de développement guidé par les tests
+## Expérimenter les tests automatisés d'interfaces utilisateurs
