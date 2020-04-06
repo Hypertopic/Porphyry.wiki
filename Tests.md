@@ -31,7 +31,7 @@ Lancez le résultat de la commande suivante :
 
     docker run --rm --volume "$(pwd)":/app --tty --env APP_HOST="http://192.168.99.1:3000" benel/cucumber-capybara --retry 2
 
-Normalement certaines étapes doivent prendre quelques secondes et passer au "vert". Les scénarios peuvent être en réussis (`passed`), en attente d'implémentation (`pending`), instables (`flaky`), mais pas échoués (`failed`).
+Normalement certaines étapes doivent prendre quelques secondes et passer au "vert". Les scénarios peuvent être réussis (`passed`), en attente d'implémentation (`pending`), instables (`flaky`), mais pas échoués (`failed`).
 
 Une fois que cela fonctionne, créez un alias (sans l'option `retry`) : 
 
