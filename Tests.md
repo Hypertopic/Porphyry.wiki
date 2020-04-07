@@ -2,7 +2,7 @@ Sauf indication contraire, toutes les commandes qui sont données doivent être 
 
 ### 1. Sauvegarder ses modifications et revenir à la dernière révision officielle
 
-Au cas où vous auriez fait des modifications hors-commits (par exemple sur des fichiers de configuration) que vous voudriez garder de côté : 
+Au cas où vous auriez fait des modifications hors-commits que vous voudriez garder pour plus tard (par exemple sur des fichiers de configuration), lancez la commande : 
 
     git stash
 
