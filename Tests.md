@@ -65,7 +65,7 @@ Lancez les tests avec `cucumber --retry 1` et vérifiez qu'ils échouent :
     100 steps (2 failed, 6 skipped, 1 pending, 91 passed)
     0m56.242s
 
-La fin des messages est explicite : vous avez désormais un scénario qui échoue... Et il s'agit précisément de celui que vous avez ajouté. C'est normal... Rappelez vous du cours : vous venez de vous fixer un objectif de développement.
+La fin des messages est explicite : vous avez désormais un scénario qui échoue... Et il s'agit précisément de celui que vous avez ajouté. C'est normal... Rappelez vous du cours : vous venez de vous fixer un objectif de développement 👍 
 
 Remontez dans les messages jusqu'au début de ceux qui s'affichent en rouge :  
 
