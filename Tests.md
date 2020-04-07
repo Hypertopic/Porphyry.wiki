@@ -6,10 +6,12 @@ Au cas où vous auriez fait des modifications hors-commits que vous voudriez gar
 
     git stash
 
-Laissez de côté vos contributions, revenez à la branche officielle et mettez la à jour : 
+Laissez de côté vos contributions, revenez à la branche maître (`v7`) et mettez la à jour par rapport à l'entrepôt officiel (`Hypertopic/Porphyry`) : 
 
     git checkout v7
-    git pull
+    git remote add official https://github.com/Hypertopic/Porphyry.git
+    git pull official v7
+
 ### 2. Lancer une version modifiable de Porphyry
 
     npm start
