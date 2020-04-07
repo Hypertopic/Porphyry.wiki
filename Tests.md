@@ -4,7 +4,34 @@ Normalement, à la suite des séances précédentes, vous avez une – et une se
 
 ![git log](/Hypertopic/Porphyry/wiki/logs.png)
 
-Notez bien le nom de votre branche (après le `HEAD ->` en bleu, dans mon cas c'est `dev`), vous en aurez besoin plus tard.
+Remarquez la contribution d'écart entre la branche marquée `HEAD` (en bleu) et celle marquée `origin/v7` (en rouge). Notez bien le nom de votre branche (après le `HEAD`, dans mon cas c'est `dev`), vous en aurez besoin plus tard.
+
+Si vous êtes dans la situation décrite, c'est que tout va bien. Passez à la section suivante.
+
+Sinon :
+
+- Vous avez fait plusieurs contributions au lieu d'une ? Lancez les commandes suivantes (le nombre de commits en trop doit être indiqué après le tilde) : 
+
+      git reset --soft HEAD~1
+      git add features/attribute_set.feature 
+      git commit --amend --no-edit
+      git push --force 
+  
+- Vous avez fait votre contribution directement dans la branche v7 ? Identifiez dans l'historique l'identifiant de **ma** contribution la plus récente (ex : `d5599c55`). Notez que le début de l'identifiant suffit. Sur GitHub, supprimez votre entrepôt sur GitHub puis refaites un fork. Effectuez ensuite les commandes ci-dessous dans votre dossier local de Porphyry (en remplaçant l'identifiant si nécessaire) : 
+
+      git branch fix-143
+      git checkout v7
+      git reset --hard d5599c55
+      git push --force
+
+- Vous avez modifié le fichier `features/attribute_set.feature` mais vous n'avez pas fait de contribution du tout ?
+
+      git checkout -b fix-143
+      git add features/attribute_set.feature 
+      git commit -m "FIX: Add a resource to an item as a link (fixes #143)"
+      git push --force
+
+- Vous n'avez rien fait ou vous êtes complètement perdu.
 
 ### 1. Sauvegarder vos modifications et revenir à la dernière révision officielle
 
