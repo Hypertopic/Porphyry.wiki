@@ -16,7 +16,7 @@ Laissez de côté vos contributions, revenez à la branche officielle et mettez 
 
 ### 3. Mettre en place son environnement de test
 
-#### Vous utilisez "Docker Toolbox" (sous Windows Home) ?
+#### Vous utilisez "Docker Toolbox" (parce que vous êtes sous Windows Famille) ?
 
 Affichez l'adresse IP de votre machine du point de vue de votre machine virtuelle : 
 
