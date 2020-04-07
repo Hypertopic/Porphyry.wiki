@@ -55,8 +55,9 @@ Maintenant que vous savez que tous les tests existants passent, commencez le pro
 Au cas où il y aurait eu des contributions officielles depuis votre clone, appliquez votre contribution à la suite de la dernière contribution officielle (en remplaçant `fix-143` par le nom de votre branche) : 
 
     git rebase v7 fix-143
+    git checkout fix-143
 
-Lancez les tests avec `cucumber --retry 1` et vérifiez qu'ils échouent : 
+Lancez les tests avec `cucumber --retry 2` et vérifiez qu'ils échouent : 
 
     Failing Scenarios:
     cucumber features/attribute_set.feature:12 # Scénario: ayant pour valeur des URI
@@ -74,12 +75,23 @@ Remontez dans les messages jusqu'au début de ceux qui s'affichent en rouge :
 Cela demande un peu d'entraînement pour repérer les différentes parties du message, mais une fois vos yeux "accommodés", vous voyez que vous auriez dû avoir `https://www.aube-champagne.com/fr/poi/hotel-de-vauluisant-musee-de-vauluisant/#cdt-information` et qu'à la place vous avez eu seulement `https`. Visiblement, l'URI a été tronquée au niveau de `:`. Sachant que c'est également le séparateur entre l'attribut et sa valeur, il devient évident que le logiciel fait du zèle : il tronque également la valeur de l'attribut à chaque occurence de `:`.
 
 Il faut désormais repérer ou se trouve le code à modifier. Nous verrons lors de la prochaine séance comment est structuré une application React. En attendant, rendez vous dans `src/components/Item/Item.jsx`, dans la méthode `_submitAttribute` et repérez la ligne contenant la méthode `split`. Testez le problème puis une solution dans node (en mode interactif) : 
+
 ```js
 node
 "visite:https://www.utt.fr/".split(':')
 "visite:https://www.utt.fr/".match(/([^:]*):(.*)/).splice(1)
 ^d
 ```
-Modifiez en conséquence le code.
+Modifiez en conséquence le code et relancez les tests.
+
+Vous avez désormais 9 scénarios réussis (`passed` ou `flaky`) ? Bravo, vous avez fait votre première itération en TDD 🥇 
+Pour fêter l'événement, amendez votre contribution et publiez la : 
+
+    git add src/components/Item/Item.jsx
+    git commit --amend -m "FIX: Add a resource to an item as a link (fixes #143)"
+    git push --force
+
+
+
 
 ## Expérimenter les tests automatisés d'interfaces utilisateurs
