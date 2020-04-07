@@ -4,7 +4,7 @@ Normalement, à la suite des séances précédentes, vous avez une – et une se
 
 ![git log](/Hypertopic/Porphyry/wiki/logs.png)
 
-Remarquez la contribution d'écart entre la branche marquée `HEAD` (en bleu) et celle marquée `origin/v7` (en rouge). Notez bien le nom de votre branche (après le `HEAD`, dans mon cas c'est `dev`), vous en aurez besoin plus tard.
+Remarquez la contribution d'écart entre la branche marquée `HEAD` (en bleu) et celle marquée `origin/v7` (en rouge). Notez bien le nom de votre branche (après le `HEAD`, dans mon cas par exemple c'est `dev`), vous en aurez besoin plus tard.
 
 Si vous êtes dans la situation décrite, c'est que tout va bien. Passez à la section suivante.
 
