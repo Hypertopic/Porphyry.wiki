@@ -102,4 +102,6 @@ Vous allez le faire maintenant pour une fonctionnalité déjà implémentée.
 
 Faites une copie de `features/attribute_set.feature` en tant que `features/topic_set.feature`. Adaptez le scénario pour décrire l'item non plus avec un attribut mais avec une catégorie existante (par exemple `Monture en chef d'œuvre` du point de vue `Histoire de l'art`).
 
-Lancez les tests. 
+Lancez les tests.
+
+À la fin des tests, le  
