@@ -79,7 +79,7 @@ node
 "visite:https://www.utt.fr/".split(':')
 "visite:https://www.utt.fr/".match(/([^:]*):(.*)/).splice(1)
 ^d
-
 ```
+Modifiez en conséquence le code.
 
 ## Expérimenter les tests automatisés d'interfaces utilisateurs
