@@ -29,7 +29,7 @@ Sinon :
       git checkout -b fix-143
       git add features/attribute_set.feature 
       git commit -m "FIX: Add a resource to an item as a link (fixes #143)"
-      git push --force
+      git push origin fix-143
 
 - Vous n'avez rien fait ou vous êtes complètement perdu.
 
