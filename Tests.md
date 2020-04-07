@@ -1,4 +1,4 @@
-### 1. Sauvegarder vos modifications et revenir à la dernière révision officielle
+### 1. Sauvegarder ses modifications et revenir à la dernière révision officielle
 
 Au cas où vous auriez fait des modifications hors-commits (par exemple sur des fichiers de configuration) que vous voudriez garder de côté : 
 
