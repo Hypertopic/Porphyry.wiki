@@ -28,7 +28,7 @@ Lancez la commande suivante :
 
 Normalement certaines étapes doivent prendre quelques secondes et passer au "vert". Vous devez avoir 8 scénarios qui réussissent ou sont instables (`passed` ou `flaky`), 1 en attente d'implémentation (`pending`), mais aucun qui échoue (`failed`).
 
-Une fois que cela fonctionne, créez un alias (sans l'option `retry`) : 
+Une fois que cela fonctionne, créez un alias (sans l'option `retry` afin de pouvoir la modifier) : 
 
     alias cucumber='run --rm --volume "$(pwd)":/app --tty --env APP_HOST="http://192.168.99.1:3000" benel/cucumber-capybara'
 
