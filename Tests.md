@@ -2,7 +2,7 @@
 
 Normalement, à la suite des séances précédentes, vous avez une – et une seule – contribution (*commit*) dans une nouvelle branche. Vérifiez le avec `git log`.
 
-![git log](../../wiki/logs.png)
+![git log](/Hypertopic/Porphyry/wiki/logs.png)
 
 Notez bien le nom de votre branche (après le `HEAD ->` en bleu, dans mon cas c'est `dev`), vous en aurez besoin plus tard.
 
