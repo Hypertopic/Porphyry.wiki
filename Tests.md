@@ -22,7 +22,7 @@ Affichez l'adresse IP de votre machine du point de vue de votre machine virtuell
 
 L'adresse se trouve dans la section `Carte Ethernet VirtualBox` à la ligne `Adresse IPv4`. Si elle est différente de `192.168.99.1`, il faudra par la suite remplacer cette dernière par la véritable adresse. 
 
-Lancez le résultat de la commande suivante :
+Lancez la commande suivante :
 
     docker run --rm --volume "$(pwd)":/app --tty --env APP_HOST="http://192.168.99.1:3000" benel/cucumber-capybara --retry 2
 
