@@ -1,5 +1,9 @@
 ## Préparer votre poste de travail
 
+Normalement, à la suite des séances précédentes, vous avez une contribution (*commit*) et une seule dans une nouvelle branche. Vérifiez le avec `git log`.
+
+![git log](logs.png)
+
 ### 1. Sauvegarder vos modifications et revenir à la dernière révision officielle
 
 Au cas où vous auriez fait des modifications hors-commits et/ou de nouveaux commits (dans une branche) ou encore que vous auriez fait un clone il y a longtemps :
