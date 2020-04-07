@@ -60,5 +60,6 @@ Une fois que cela fonctionne, créez un alias (sans l'option `retry`) :
     100 steps (2 failed, 6 skipped, 1 pending, 91 passed)
     0m56.242s
 
+> **expected to find text** "`https://www.aube-champagne.com/fr/poi/hotel-de-vauluisant-musee-de-vauluisant/#cdt-information`" **in** "VITRAUX\naliceSe déconnecter\n Retour à l'accueil\nDescription\nAttributs du document\n`visite`\t`https`\t\nHistoire des religions\nHistoire de l'art\nundefined" 
 
 ## Expérimenter les tests automatisés d'interfaces utilisateurs
