@@ -1,3 +1,5 @@
+Sauf indication contraire, toutes les commandes qui sont données doivent être effectuées à partir du dossier des sources de Porphyry.
+
 ### 1. Sauvegarder ses modifications et revenir à la dernière révision officielle
 
 Au cas où vous auriez fait des modifications hors-commits (par exemple sur des fichiers de configuration) que vous voudriez garder de côté : 
