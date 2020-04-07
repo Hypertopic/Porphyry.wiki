@@ -73,14 +73,17 @@ Remontez dans les messages jusqu'au début de ceux qui s'affichent en rouge :
 
 Cela demande un peu d'entraînement pour repérer les différentes parties du message, mais une fois vos yeux "accommodés", vous voyez que vous auriez dû avoir `https://www.aube-champagne.com/fr/poi/hotel-de-vauluisant-musee-de-vauluisant/#cdt-information` et qu'à la place vous avez eu seulement `https`. Visiblement, l'URI a été tronquée au niveau de `:`. Sachant que c'est également le séparateur entre l'attribut et sa valeur, il devient évident que le logiciel fait du zèle : il tronque également la valeur de l'attribut à chaque occurence de `:`.
 
-Il faut désormais repérer ou se trouve le code à modifier. Nous verrons lors de la prochaine séance comment est structuré une application React. En attendant, rendez vous dans `src/components/Item/Item.jsx`, dans la méthode `_submitAttribute` et repérez la ligne contenant la méthode `split`. Le problème est assez courant pour être [traité dans StackOverflow](https://stackoverflow.com/questions/4607745/split-string-only-on-first-instance-of-specified-character). Testez le problème puis la première solution dans node (en mode interactif) : 
+Il faut désormais repérer ou se trouve le code à modifier. Nous verrons lors de la prochaine séance comment est structuré une application React. En attendant, rendez vous dans `src/components/Item/Item.jsx`, dans la méthode `_submitAttribute` et repérez la ligne contenant la méthode `split`. Testez le problème puis la première solution dans node (en mode interactif) : 
 
 ```shell
 node
 ```
 ```js
-"visite:https://www.aube-champagne.com/fr/poi/hotel-de-vauluisant-musee-de-vauluisant/#cdt-information".split(':')
-"visite:https://www.aube-champagne.com/fr/poi/hotel-de-vauluisant-musee-de-vauluisant/#cdt-information".match(/([^:]*):(.*)/).splice(1)
+"visite:https://www.utt.fr/".split(':')
+"visite:https://www.utt.fr/".match(/([^:]*):(.*)/).splice(1)
+```
+```
+^d
 ```
 
 ## Expérimenter les tests automatisés d'interfaces utilisateurs
