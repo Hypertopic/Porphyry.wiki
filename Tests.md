@@ -2,9 +2,9 @@
 
 Normalement, à la suite des séances précédentes, vous avez une – et une seule – contribution (*commit*) dans une nouvelle branche. Vérifiez le avec `git log`.
 
-![git log](./logs.png)
+![git log](../../wiki/logs.png)
 
-Notez bien le nom de votre branche, vous en aurez besoin plus tard.
+Notez bien le nom de votre branche (après le `HEAD ->` en bleu, dans mon cas c'est `dev`), vous en aurez besoin plus tard.
 
 ### 1. Sauvegarder vos modifications et revenir à la dernière révision officielle
 
