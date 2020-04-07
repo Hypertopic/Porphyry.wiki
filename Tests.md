@@ -31,7 +31,7 @@ Lancez le résultat de la commande suivante :
 
     docker run --rm --volume "$(pwd)":/app --tty --env APP_HOST="http://192.168.99.1:3000" benel/cucumber-capybara --retry 2
 
-Normalement certaines étapes doivent prendre quelques secondes et passer au "vert". Les scénarios peuvent être réussis (`passed`), en attente d'implémentation (`pending`), instables (`flaky`), mais pas échoués (`failed`).
+Normalement certaines étapes doivent prendre quelques secondes et passer au "vert". Vous devez avoir 8 scénarios qui réussissent ou sont instables (`passed` ou `flaky`), 1 en attente d'implémentation (`pending`), mais aucun qui échoue (`failed`).
 
 Une fois que cela fonctionne, créez un alias (sans l'option `retry`) : 
 
@@ -43,11 +43,22 @@ Lancez le résultat de la commande suivante :
 
     docker run --rm --volume "$(pwd)":/app --tty --env APP_HOST="http://$(hostname):3000" benel/cucumber-capybara --retry 2
 
-Normalement certaines étapes doivent prendre quelques secondes et passer au "vert". Les scénarios peuvent être en réussis (`passed`), en attente d'implémentation (`pending`), instables (`flaky`), mais pas échoués (`failed`).
+Normalement certaines étapes doivent prendre quelques secondes et passer au "vert". Vous devez avoir 8 scénarios qui réussissent ou sont instables (`passed` ou `flaky`), 1 en attente d'implémentation (`pending`), mais aucun qui échoue (`failed`).
 
 Une fois que cela fonctionne, créez un alias (sans l'option `retry`) : 
 
     alias cucumber='docker run --rm --volume "$(pwd)":/app --tty --env APP_HOST="http://$(hostname):3000" benel/cucumber-capybara'
 
 ## Expérimenter le cycle de développement guidé par les tests
+
+`cucumber --retry 1`
+
+    Failing Scenarios:
+    cucumber features/attribute_set.feature:12 # Scénario: ayant pour valeur des URI
+
+    10 scenarios (1 failed, 1 pending, 8 passed)
+    100 steps (2 failed, 6 skipped, 1 pending, 91 passed)
+    0m56.242s
+
+
 ## Expérimenter les tests automatisés d'interfaces utilisateurs
