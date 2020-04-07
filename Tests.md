@@ -1,8 +1,10 @@
 ## Préparer votre poste de travail
 
-Normalement, à la suite des séances précédentes, vous avez une contribution (*commit*) et une seule dans une nouvelle branche. Vérifiez le avec `git log`.
+Normalement, à la suite des séances précédentes, vous avez une – et une seule – contribution (*commit*) dans une nouvelle branche. Vérifiez le avec `git log`.
 
-![git log](logs.png)
+![git log](./logs.png)
+
+Notez bien le nom de votre branche, vous en aurez besoin plus tard.
 
 ### 1. Sauvegarder vos modifications et revenir à la dernière révision officielle
 
