@@ -48,7 +48,13 @@ Une fois que cela fonctionne, créez un alias (sans l'option `retry`) :
 
 ## Expérimenter le cycle de développement guidé par les tests
 
-`cucumber --retry 1`
+Maintenant que vous savez que tous les tests existants passent, commencez le processus de développement guidé par les tests : ajoutez un test qui échoue. Normalement, vous en avez préparé un : le scénario du fix #143.
+
+Au cas où il y aurait eu des contributions officielles depuis votre clone, appliquez votre contribution à la suite de la dernière contribution officielle (en remplaçant `fix-143` par le nom de votre branche) : 
+
+    git rebase v7 fix-143
+
+Lancez les tests avec `cucumber --retry 1` et vérifiez qu'ils échouent : 
 
     Failing Scenarios:
     cucumber features/attribute_set.feature:12 # Scénario: ayant pour valeur des URI
@@ -57,6 +63,12 @@ Une fois que cela fonctionne, créez un alias (sans l'option `retry`) :
     100 steps (2 failed, 6 skipped, 1 pending, 91 passed)
     0m56.242s
 
+La fin des messages est explicite : vous avez désormais un scénario qui échoue... Et il s'agit précisément de celui que vous avez ajouté. C'est normal... Rappelez vous du cours : vous venez de vous fixer un objectif de développement.
+
+Remontez dans les messages jusqu'au début de ceux qui s'affichent en rouge :  
+
 > **expected to find text** "`https://www.aube-champagne.com/fr/poi/hotel-de-vauluisant-musee-de-vauluisant/#cdt-information`" **in** "VITRAUX\naliceSe déconnecter\n Retour à l'accueil\nDescription\nAttributs du document\n`visite`\t`https`\t\nHistoire des religions\nHistoire de l'art\nundefined" 
+
+Cela demande un peu d'entraînement pour repérer les différentes parties du message, mais une fois vos yeux "accommodés", vous voyez que vous auriez dû avoir `https://www.aube-champagne.com/fr/poi/hotel-de-vauluisant-musee-de-vauluisant/#cdt-information` et qu'à la place vous avez eu seulement `https`. Visiblement, l'URI a été tronquée au niveau de `:`. Sachant que c'est également le séparateur entre l'attribut et sa valeur, il devient évident que le logiciel fait du zèle : il tronque également la valeur de l'attribut à chaque occurence de `:`.
 
 ## Expérimenter les tests automatisés d'interfaces utilisateurs
