@@ -16,11 +16,11 @@ Laissez de côté vos contributions, revenez à la branche maître (`v7`) et met
 
 - Installez les dépendances (vous avez environ une minute pour vous préparer un ☕️) : 
 
-     npm install 
+      npm install 
 
-- Lancez cette version modifiable de Porphyry : 
+- Lancez Porphyry : 
 
-     npm start
+      npm start
 
 ### 3. Mettre en place son environnement de test
 
