@@ -99,15 +99,3 @@ Pour fêter l'événement, amendez votre contribution et publiez la :
 
 Avez-vous remarqué le petit symbole à côté de votre demande d'intégration ? Cliquez dessus pour voir à quoi cela correspond. À quoi cela sert-il ? Que signifient les initiales CI dans le nom "Travis CI" ?
 
-## Expérimenter les tests automatisés d'interfaces utilisateurs
-
-Revenez à la branche maître (`v7`). 
-
-Pour le scénario précédent, vous n'aviez pas eu à dire *comment* tester les différentes étapes car vous aviez copié-collé les étapes d'un autre scénario. 
-Vous allez le faire maintenant pour une fonctionnalité déjà implémentée.
-
-Faites une copie de `features/attribute_set.feature` en tant que `features/topic_set.feature`. Adaptez le scénario pour décrire l'item non plus avec un attribut mais avec une catégorie existante (par exemple `Monture en chef d'œuvre` du point de vue `Histoire de l'art`).
-
-Lancez les tests.
-
-À la fin des tests, le  
